@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>CityCycle — Smart Rides</title>
+  <meta name="description" content="CityCycle — Smart, Safe & Eco-Friendly Rides" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+ <!-- HEADER -->
+<header class="site-header container">
+  <div class="logo">
+    <img src="assets/screens/logo.png" alt="CityCycle Logo" class="logo-img" />
+    <div class="brand">
+      
+    </div>
+  </div>
+
+  <nav class="nav" id="navMenu">
+    <a href="#features">Features</a>
+    <a href="#how">How it Works</a>
+    <a href="#preview">App</a>
+    <a href="#impact">Impact</a>
+    <a class="btn primary" href="#">Download</a>
+  </nav>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+</header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="hero container fade">
+      <div class="hero-left">
+        <h1>Smart Rides, <span class="accent">Made for Your Day</span></h1>
+        <p class="lead">CityCycle helps you pick safe, eco-friendly rides with smart suggestions, route
+          planning and live alerts — so you can enjoy riding across the city.</p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#">Download App</a>
+          <a class="btn ghost" href="#how">Learn More</a>
+        </div>
+
+        <div class="quick-stats">
+          <div class="stat">
+            <div class="ico">🚲</div>
+            <div><small>Rides</small><strong id="rides-count">120k+</strong></div>
+          </div>
+          <div class="stat">
+            <div class="ico">🌍</div>
+            <div><small>CO₂ saved</small><strong id="co2-count">2,500 t</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-image">
+          <img src="assets/screens/cycle .png" alt="city cycling" />
+          <!-- <div class="mini-card">
+            <div class="next">Next stop</div>
+            <div class="route">25 min via River Park</div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section container fade">
+      <h2>Features</h2>
+      <p class="muted">Everything you need for smarter, safer, greener rides.</p>
+
+      <div class="features-grid">
+        <article class="feature card">
+          <img src="assets/icon-suggestions.svg" alt="" class="feat-ico" />
+          <!-- <div class="circle">1</div> -->
+          <h3>Smart Ride Suggestions</h3>
+          <p>Personalized routes based on your habits and city conditions.</p>
+        </article>
+
+        <article class="feature card">
+          <img src="assets/icon-route.svg" alt="" class="feat-ico" />
+          <!-- <div class="circle">2</div> -->
+          <h3>Route Planning</h3>
+          <p>Fastest or greenest routes — choose your priority.</p>
+        </article>
+
+        <article class="feature card">
+          <img src="assets/icon-weather.svg" alt="" class="feat-ico" />
+          <!-- <div class="circle">3</div> -->
+          <h3>Weather & Safety Alerts</h3>
+          <p>Real-time updates to keep you safe while riding.</p>
+        </article>
+
+        <article class="feature card">
+          <img src="assets/icon-stats.svg" alt="" class="feat-ico" />
+          <!-- <div class="circle">4</div> -->
+          <h3>Ride Stats & History</h3>
+          <p>Track distance, calories and CO₂ saved across rides.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section how container fade">
+      <h2>How it Works</h2>
+      <p class="muted">A simple three-step flow to get you rolling.</p>
+
+      <div class="steps">
+        <div class="step card">
+          <div class="num">1</div>
+          <h4>Plan</h4>
+          <p>Choose your destination and preferences.</p>
+        </div>
+
+        <div class="step card">
+          <div class="num">2</div>
+          <h4>Get Suggestions</h4>
+          <p>Receive curated ride options based on safety and eco impact.</p>
+        </div>
+
+        <div class="step card">
+          <div class="num">3</div>
+          <h4>Ride Safely</h4>
+          <p>Follow guidance and live alerts for a secure journey.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREVIEW / APP SCREENS (Swiper) -->
+    <section id="preview" class="section container fade">
+      <h2>App Screens</h2>
+      <p class="muted">Preview of the CityCycle mobile experience.</p>
+
+      <!-- Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="phone">
+              <img src="assets/screens/screen1.png" alt="Screen 1" />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="phone">
+              <img src="assets/screens/screen2.png" alt="Screen 2" />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="phone">
+              <img src="assets/screens/screen3.png" alt="Screen 3" />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="phone">
+              <img src="assets/screens/screen4.png" alt="Screen 4" />
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impact" class="section impact container fade">
+      <div class="impact-left card">
+        <h3>Sustainability & Impact</h3>
+        <p class="muted">CityCycle reduces emissions and improves health — one ride at a time.</p>
+
+        <ul class="muted impacts-list">
+          <li>CO₂ saved: <strong id="co2-animated">2,500</strong> tonnes</li>
+          <li>Health: Avg. 30% more active trips</li>
+          <li>Encourages low-emission routes</li>
+        </ul>
+      </div>
+
+      <div class="impact-right">
+        <div class="impact-stats">
+          <div class="stat-card card"><small>CO₂ Saved</small><strong>2,500 t</strong><small>Equivalent to 5,000 tree-years</small></div>
+          <div class="stat-card card"><small>Active Trips</small><strong>120k+</strong><small>Improved community health</small></div>
+          <div class="stat-card card"><small>Avg CO₂ per ride</small><strong>0.2 kg</strong><small>Lower than car trips</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">
+          <div class="mark">CC</div>
+          <div class="brand"><strong>CityCycle</strong><span>Smart, Safe & Eco Rides</span></div>
+        </div>
+        <p class="muted small">© <span id="year"></span> CityCycle. All rights reserved.</p>
+      </div>
+
+      <div class="links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Download</a></li>
+        </ul>
+      </div>
+
+      <div class="social">
+        <h4>Follow us</h4>
+        <div class="social-ico"><span>f</span><span>in</span><span>t</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

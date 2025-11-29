@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780">
+  <rect width="360" height="780" rx="30" fill="#fff"/>
+  <rect x="20" y="24" width="320" height="120" rx="12" fill="#eef6ff"/>
+  <text x="40" y="80" font-size="18" fill="#11407a">Safety Alerts</text>
+  <rect x="20" y="160" width="320" height="520" rx="12" fill="#f7fbff"/>
+  <text x="40" y="220" font-size="16" fill="#11407a">Weather, road closures, incident reports...</text>
+</svg>

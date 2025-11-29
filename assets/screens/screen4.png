@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780">
+  <rect width="360" height="780" rx="30" fill="#fff"/>
+  <rect x="20" y="24" width="320" height="120" rx="12" fill="#fff0f6"/>
+  <text x="40" y="80" font-size="18" fill="#7a1350">Profile & Rewards</text>
+  <rect x="20" y="160" width="320" height="520" rx="12" fill="#fff5fb"/>
+  <text x="40" y="220" font-size="16" fill="#7a1350">Achievements, rewards and badges...</text>
+</svg>

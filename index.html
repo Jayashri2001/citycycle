@@ -134,91 +134,121 @@
     </section>
 
     <!-- PREVIEW / APP SCREENS (Swiper) -->
-    <section id="preview" class="section container fade">
-      <h2>App Screens</h2>
-      <p class="muted">Preview of the CityCycle mobile experience.</p>
+  <section id="preview" class="app-preview fade p-1">
+  <h2 class="demo">App Screens Preview</h2>
 
-      <!-- Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-          <div class="swiper-slide">
-            <div class="phone">
-              <img src="assets/screens/screen1.png" alt="Screen 1" />
-            </div>
-          </div>
+  <div class="swiper appSwiper">
+    <div class="swiper-wrapper">
 
-          <div class="swiper-slide">
-            <div class="phone">
-              <img src="assets/screens/screen2.png" alt="Screen 2" />
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="phone">
-              <img src="assets/screens/screen3.png" alt="Screen 3" />
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="phone">
-              <img src="assets/screens/screen4.png" alt="Screen 4" />
-            </div>
-          </div>
-        </div>
-        <div class="swiper-pagination"></div>
+      <div class="swiper-slide">
+        <div class="phone-box screen-login"></div>
       </div>
 
-    </section>
+      <div class="swiper-slide">
+        <div class="phone-box screen-dashboard"></div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="phone-box screen-profile"></div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="phone-box screen-settings"></div>
+      </div>
+
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+
+
 
     <!-- IMPACT -->
     <section id="impact" class="section impact container fade">
-      <div class="impact-left card">
-        <h3>Sustainability & Impact</h3>
-        <p class="muted">CityCycle reduces emissions and improves health — one ride at a time.</p>
+  <h2>Sustainability & Impact</h2>
+  <p class="muted center">CityCycle reduces emissions and improves health — one ride at a time.</p>
 
-        <ul class="muted impacts-list">
-          <li>CO₂ saved: <strong id="co2-animated">2,500</strong> tonnes</li>
-          <li>Health: Avg. 30% more active trips</li>
-          <li>Encourages low-emission routes</li>
-        </ul>
-      </div>
+  <div class="impact-wrapper">
 
-      <div class="impact-right">
-        <div class="impact-stats">
-          <div class="stat-card card"><small>CO₂ Saved</small><strong>2,500 t</strong><small>Equivalent to 5,000 tree-years</small></div>
-          <div class="stat-card card"><small>Active Trips</small><strong>120k+</strong><small>Improved community health</small></div>
-          <div class="stat-card card"><small>Avg CO₂ per ride</small><strong>0.2 kg</strong><small>Lower than car trips</small></div>
+    <!-- LEFT -->
+    <div class="impact-left card">
+      <h3>Eco Benefits</h3>
+
+      <ul class="muted impacts-list">
+        <li><strong>CO₂ Saved:</strong> 2,500 tonnes</li>
+        <li><strong>Health Benefits:</strong> 30% more active trips</li>
+        <li><strong>Eco-Friendly Rides:</strong> Encourages low-emission routes</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="impact-right">
+      <div class="impact-stats">
+
+        <div class="stat-card card">
+          <small>CO₂ Saved</small>
+          <strong>2,500 t</strong>
+          <small>Equivalent to 5,000 tree-years</small>
         </div>
-      </div>
-    </section>
-  </main>
 
-  <!-- FOOTER -->
-  <footer class="site-footer container">
-    <div class="footer-grid">
-      <div>
-        <div class="logo">
-          <div class="mark">CC</div>
-          <div class="brand"><strong>CityCycle</strong><span>Smart, Safe & Eco Rides</span></div>
+        <div class="stat-card card">
+          <small>Active Trips</small>
+          <strong>120k+</strong>
+          <small>Improved community health</small>
         </div>
-        <p class="muted small">© <span id="year"></span> CityCycle. All rights reserved.</p>
-      </div>
 
-      <div class="links">
-        <h4>Product</h4>
-        <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#">Pricing</a></li>
-          <li><a href="#">Download</a></li>
-        </ul>
-      </div>
+        <div class="stat-card card">
+          <small>Avg CO₂ per ride</small>
+          <strong>0.2 kg</strong>
+          <small>Lower than car trips</small>
+        </div>
 
-      <div class="social">
-        <h4>Follow us</h4>
-        <div class="social-ico"><span>f</span><span>in</span><span>t</span></div>
       </div>
     </div>
-  </footer>
+  </div>
+</section>
+<footer class="site-footer container">
+  <div class="footer-grid">
+
+    <!-- LOGO & COPY -->
+    <div class="footer-col">
+      <div class="logo">
+        <img src="assets/screens/logo.png" class="footer-logo" alt="CityCycle Logo">
+        <div class="brand">
+          <strong>CityCycle</strong>
+          <span>Smart, Safe & Eco Rides</span>
+        </div>
+      </div>
+      <p class="muted small">© <span id="year"></span> CityCycle. All rights reserved.</p>
+    </div>
+
+    <!-- MENU LINKS -->
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#impact">Sustainability</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Download</a></li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="social-ico">
+        <span>f</span>
+        <span>in</span>
+        <span>t</span>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="js/script.js"></script>

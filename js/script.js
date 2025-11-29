@@ -56,3 +56,26 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+var appSwiper = new Swiper(".appSwiper", {
+    slidesPerView: 1.1,
+    spaceBetween: 10,
+    centeredSlides: true,
+    loop: true,
+
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+
+    breakpoints: {
+        768: {
+            slidesPerView: 2.6,
+            centeredSlides: true,
+            spaceBetween: 20,
+        },
+        1024: {
+            slidesPerView: 3,
+            centeredSlides: false,
+        }
+    }
+});
